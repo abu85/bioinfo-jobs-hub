@@ -116,7 +116,7 @@
     "url": "https://cambiotraining.github.io/hpc-intro/",
     "repo_url": "https://github.com/cambiotraining/hpc-intro",
     "author": "cambiotraining",
-    "stars": 21,
+    "stars": 22,
     "source": "Glittr.org"
   },
   {
@@ -633,7 +633,7 @@
     "category": "Omics analysis",
     "topic": "Metagenomics",
     "title": "Training material for the workshop Metagenomics data analysis of mixed microbial communities",
-    "url": "https://www.sib.swiss/training/course/20250507_MEMIC",
+    "url": "https://sib-swiss.github.io/metagenomics-training/",
     "repo_url": "https://github.com/sib-swiss/metagenomics-data-analysis-training",
     "author": "SIB Swiss Institute of Bioinformatics",
     "stars": 8,
@@ -656,7 +656,7 @@
     "url": "https://waldronlab.io/MultiAssayWorkshop/",
     "repo_url": "https://github.com/waldronlab/MultiAssayWorkshop",
     "author": "Waldron Lab at the CUNY SPH",
-    "stars": 25,
+    "stars": 24,
     "source": "Glittr.org"
   },
   {
@@ -786,7 +786,7 @@
     "url": "http://rnabio.org",
     "repo_url": "https://github.com/griffithlab/rnabio.org",
     "author": "The Griffith Lab",
-    "stars": 128,
+    "stars": 127,
     "source": "Glittr.org"
   },
   {
@@ -826,7 +826,7 @@
     "url": "https://www.sc-best-practices.org",
     "repo_url": "https://github.com/theislab/single-cell-best-practices",
     "author": "Theis Lab",
-    "stars": 1310,
+    "stars": 1309,
     "source": "Glittr.org"
   },
   {
@@ -846,7 +846,7 @@
     "url": "https://nbisweden.github.io/workshop-scRNAseq/",
     "repo_url": "https://github.com/nbisweden/workshop-scRNAseq",
     "author": "NBIS - National Bioinformatics Infrastructure Sweden",
-    "stars": 246,
+    "stars": 245,
     "source": "Glittr.org"
   },
   {
@@ -986,7 +986,7 @@
     "url": "https://hbctraining.github.io/Intro-to-DGE/",
     "repo_url": "https://github.com/hbctraining/DGE_workshop_salmon_online",
     "author": "Teaching materials at the Harvard Chan Bioinformatics Core",
-    "stars": 225,
+    "stars": 224,
     "source": "Glittr.org"
   },
   {
@@ -1056,7 +1056,7 @@
     "url": "https://github.com/MareesAT/GWA_tutorial",
     "repo_url": "https://github.com/MareesAT/GWA_tutorial",
     "author": "Andries Marees",
-    "stars": 1033,
+    "stars": 1035,
     "source": "Glittr.org"
   },
   {
@@ -1126,7 +1126,7 @@
     "url": "https://github.com/harvardinformatics/learning-bioinformatics-at-home",
     "repo_url": "https://github.com/harvardinformatics/learning-bioinformatics-at-home",
     "author": "Harvard Informatics",
-    "stars": 1715,
+    "stars": 1716,
     "source": "Glittr.org"
   },
   {
@@ -1136,7 +1136,7 @@
     "url": "https://github.com/crazyhottommy/getting-started-with-genomics-tools-and-resources",
     "repo_url": "https://github.com/crazyhottommy/getting-started-with-genomics-tools-and-resources",
     "author": "Ming Tang",
-    "stars": 1407,
+    "stars": 1406,
     "source": "Glittr.org"
   },
   {
@@ -1176,7 +1176,7 @@
     "url": "https://hbctraining.github.io/Training-modules/",
     "repo_url": "https://github.com/hbctraining/Training-modules",
     "author": "Teaching materials at the Harvard Chan Bioinformatics Core",
-    "stars": 370,
+    "stars": 369,
     "source": "Glittr.org"
   },
   {
@@ -1186,7 +1186,7 @@
     "url": "https://github.com/gladstone-institutes/Bioinformatics-Presentations/wiki",
     "repo_url": "https://github.com/gladstone-institutes/Bioinformatics-Workshops",
     "author": "gladstone-institutes",
-    "stars": 255,
+    "stars": 254,
     "source": "Glittr.org"
   },
   {
@@ -1406,7 +1406,7 @@
     "url": "https://github.com/cxli233/FriendsDontLetFriends",
     "repo_url": "https://github.com/cxli233/FriendsDontLetFriends",
     "author": "C. Li",
-    "stars": 7228,
+    "stars": 7227,
     "source": "Glittr.org"
   },
   {
@@ -1416,7 +1416,7 @@
     "url": "https://clauswilke.com/dataviz",
     "repo_url": "https://github.com/clauswilke/dataviz",
     "author": "Claus Wilke",
-    "stars": 3566,
+    "stars": 3565,
     "source": "Glittr.org"
   },
   {
@@ -1426,7 +1426,7 @@
     "url": "https://ggplot2-book.org",
     "repo_url": "https://github.com/hadley/ggplot2-book",
     "author": "Hadley Wickham",
-    "stars": 1685,
+    "stars": 1686,
     "source": "Glittr.org"
   },
   {
@@ -1486,7 +1486,7 @@
     "url": "http://makefiletutorial.com",
     "repo_url": "https://github.com/theicfire/makefiletutorial",
     "author": "Chase Lambert",
-    "stars": 6026,
+    "stars": 6028,
     "source": "Glittr.org"
   },
   {
@@ -1616,7 +1616,7 @@
     "url": "https://thealgorithms.github.io/Python/",
     "repo_url": "https://github.com/TheAlgorithms/Python",
     "author": "The Algorithms",
-    "stars": 226671,
+    "stars": 226689,
     "source": "Glittr.org"
   },
   {
@@ -1626,7 +1626,7 @@
     "url": "http://jakevdp.github.io/PythonDataScienceHandbook",
     "repo_url": "https://github.com/jakevdp/PythonDataScienceHandbook",
     "author": "Jake Vanderplas",
-    "stars": 50555,
+    "stars": 50562,
     "source": "Glittr.org"
   },
   {
@@ -1636,7 +1636,7 @@
     "url": "https://github.com/zhiwehu/Python-programming-exercises",
     "repo_url": "https://github.com/zhiwehu/Python-programming-exercises",
     "author": "Jeffrey Hu",
-    "stars": 29984,
+    "stars": 29990,
     "source": "Glittr.org"
   },
   {
@@ -1646,7 +1646,7 @@
     "url": "https://docs.python-guide.org",
     "repo_url": "https://github.com/realpython/python-guide",
     "author": "Real Python",
-    "stars": 29955,
+    "stars": 29960,
     "source": "Glittr.org"
   },
   {
@@ -1656,7 +1656,7 @@
     "url": "https://github.com/wesm/pydata-book",
     "repo_url": "https://github.com/wesm/pydata-book",
     "author": "Wes McKinney",
-    "stars": 25146,
+    "stars": 25142,
     "source": "Glittr.org"
   },
   {
@@ -1666,7 +1666,7 @@
     "url": "https://github.com/trekhleb/learn-python",
     "repo_url": "https://github.com/trekhleb/learn-python",
     "author": "Oleksii Trekhleb",
-    "stars": 18651,
+    "stars": 18654,
     "source": "Glittr.org"
   },
   {
@@ -1766,7 +1766,7 @@
     "url": "https://r4ds.hadley.nz",
     "repo_url": "https://github.com/hadley/r4ds",
     "author": "Hadley Wickham",
-    "stars": 5218,
+    "stars": 5217,
     "source": "Glittr.org"
   },
   {
@@ -1806,7 +1806,7 @@
     "url": "http://swirlstats.com",
     "repo_url": "https://github.com/swirldev/swirl",
     "author": "swirl development team",
-    "stars": 1227,
+    "stars": 1228,
     "source": "Glittr.org"
   },
   {
@@ -1846,7 +1846,7 @@
     "url": "https://rustlings.rust-lang.org",
     "repo_url": "https://github.com/rust-lang/rustlings",
     "author": "The Rust Programming Language",
-    "stars": 64941,
+    "stars": 64954,
     "source": "Glittr.org"
   },
   {
@@ -1856,7 +1856,7 @@
     "url": "https://google.github.io/comprehensive-rust/",
     "repo_url": "https://github.com/google/comprehensive-rust",
     "author": "Google",
-    "stars": 33645,
+    "stars": 33656,
     "source": "Glittr.org"
   },
   {
@@ -2096,7 +2096,7 @@
     "url": "https://github.com/udlbook/udlbook",
     "repo_url": "https://github.com/udlbook/udlbook",
     "author": "udlbook",
-    "stars": 10211,
+    "stars": 10209,
     "source": "Glittr.org"
   },
   {
@@ -2123,10 +2123,10 @@
     "category": "Statistics and machine learning",
     "topic": "Data science",
     "title": "Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼",
-    "url": "https://courses.datatalks.club/register/de-zoomcamp/",
+    "url": "https://datatalks.club/courses/de-zoomcamp",
     "repo_url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
     "author": "DataTalksClub",
-    "stars": 47302,
+    "stars": 47331,
     "source": "Glittr.org"
   },
   {
@@ -2166,7 +2166,7 @@
     "url": "https://datasciencebox.org",
     "repo_url": "https://github.com/tidyverse/datascience-box",
     "author": "tidyverse",
-    "stars": 1027,
+    "stars": 1028,
     "source": "Glittr.org"
   },
   {
@@ -2206,7 +2206,7 @@
     "url": "https://mlabonne.github.io/blog/",
     "repo_url": "https://github.com/mlabonne/llm-course",
     "author": "Maxime Labonne",
-    "stars": 85567,
+    "stars": 85587,
     "source": "Glittr.org"
   },
   {
@@ -2276,7 +2276,7 @@
     "url": "https://mlcourse.ai",
     "repo_url": "https://github.com/Yorko/mlcourse.ai",
     "author": "Yury Kashnitsky",
-    "stars": 10825,
+    "stars": 10824,
     "source": "Glittr.org"
   },
   {
@@ -2286,7 +2286,7 @@
     "url": "https://deeplearning.mit.edu",
     "repo_url": "https://github.com/lexfridman/mit-deep-learning",
     "author": "Lex Fridman",
-    "stars": 10457,
+    "stars": 10459,
     "source": "Glittr.org"
   },
   {
@@ -2296,7 +2296,7 @@
     "url": "https://github.com/girafe-ai/ml-course",
     "repo_url": "https://github.com/girafe-ai/ml-course",
     "author": "girafe.ai",
-    "stars": 3610,
+    "stars": 3612,
     "source": "Glittr.org"
   },
   {
@@ -2316,7 +2316,7 @@
     "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/",
     "repo_url": "https://github.com/phlippe/uvadlc_notebooks/",
     "author": "Phillip Lippe",
-    "stars": 3209,
+    "stars": 3210,
     "source": "Glittr.org"
   },
   {
@@ -2326,7 +2326,7 @@
     "url": "https://inria.github.io/scikit-learn-mooc",
     "repo_url": "https://github.com/INRIA/scikit-learn-mooc",
     "author": "Inria",
-    "stars": 1462,
+    "stars": 1461,
     "source": "Glittr.org"
   },
   {
@@ -2366,7 +2366,7 @@
     "url": "https://compneuro.neuromatch.io",
     "repo_url": "https://github.com/NeuromatchAcademy/course-content",
     "author": "Neuromatch Academy",
-    "stars": 3168,
+    "stars": 3169,
     "source": "Glittr.org"
   },
   {
@@ -2376,7 +2376,7 @@
     "url": "https://github.com/rmcelreath/stat_rethinking_2023",
     "repo_url": "https://github.com/rmcelreath/stat_rethinking_2023",
     "author": "Richard McElreath",
-    "stars": 2385,
+    "stars": 2384,
     "source": "Glittr.org"
   },
   {
