@@ -1,43 +1,40 @@
 {
-  "last_run": "2026-12-15T16:29:47.726353+00:00",
+  "last_run": "2026-12-16T10:06:40.886731+00:00",
   "sources": {
     "jobRxiv": {
-      "status": "fail",
+      "status": "ok",
       "count": 25,
-      "last_success": "2026-12-14T10:32:34.313846+00:00",
-      "error": "403 Client Error: Forbidden for url: https://jobrxiv.org/?search_keywords=bioinformatics"
+      "last_success": "2026-12-16T10:06:40.886731+00:00"
     },
     "Nature Careers": {
       "status": "ok",
       "count": 20,
-      "last_success": "2026-12-15T16:29:47.726353+00:00"
+      "last_success": "2026-12-16T10:06:40.886731+00:00"
     },
     "EURAXESS": {
       "status": "ok",
       "count": 10,
-      "last_success": "2026-12-15T16:29:47.726353+00:00"
+      "last_success": "2026-12-16T10:06:40.886731+00:00"
     },
     "SciLifeLab": {
-      "status": "fail",
-      "count": 17,
-      "last_success": "2026-12-14T10:32:34.313846+00:00",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "ok",
+      "count": 20,
+      "last_success": "2026-12-16T10:06:40.886731+00:00"
     },
     "EuroScienceJobs": {
       "status": "ok",
-      "count": 24,
-      "last_success": "2026-12-15T16:29:47.726353+00:00"
+      "count": 22,
+      "last_success": "2026-12-16T10:06:40.886731+00:00"
     },
     "bioinformatics.org": {
       "status": "ok",
       "count": 15,
-      "last_success": "2026-12-15T16:29:47.726353+00:00"
+      "last_success": "2026-12-16T10:06:40.886731+00:00"
     },
     "Max Planck Society": {
-      "status": "fail",
+      "status": "ok",
       "count": 2,
-      "last_success": "2026-12-14T10:32:34.313846+00:00",
-      "error": "HTTPSConnectionPool(host='www.mpg.de', port=443): Max retries exceeded with url: /feeds/jobs.rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mpg.de', port=443) at 0x7cc274fe5640>, 'Connection to www.mpg.de timed out. (connect timeout=20)'))"
+      "last_success": "2026-12-16T10:06:40.886731+00:00"
     }
   }
 }
