@@ -209,8 +209,6 @@ p.page-sub{color:var(--ink-soft);margin:0 0 28px;max-width:640px;}
   margin:0 0 10px;
 }
 .elsewhere p{color:var(--ink-soft);font-size:13.5px;margin:0 0 12px;}
-.elsewhere ul{margin:0;padding-left:18px;}
-.elsewhere li{margin-bottom:6px;font-size:13.5px;}
 
 /* ---------- directory (training / infrastructure) ---------- */
 
@@ -229,28 +227,6 @@ p.page-sub{color:var(--ink-soft);margin:0 0 28px;max-width:640px;}
   color:var(--spruce);
   margin:0 0 14px;
 }
-.res-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;}
-.res-card{
-  border:1px solid var(--hair);
-  border-radius:6px;
-  padding:14px 16px;
-  background:#fff;
-}
-.res-card h3{
-  font-family:"IBM Plex Serif",Georgia,serif;
-  font-size:15px;
-  font-weight:600;
-  margin:0 0 4px;
-}
-.res-card p{font-size:13px;color:var(--ink-soft);margin:0 0 8px;line-height:1.5;}
-.res-card .loc{
-  font-family:"IBM Plex Mono",ui-monospace,monospace;
-  font-size:10.5px;
-  color:var(--rail);
-  text-transform:uppercase;
-  letter-spacing:.04em;
-}
-
 /* ---------- training materials: plain link list (not boxes) ---------- */
 
 .topic-block{margin-top:18px;}
@@ -273,13 +249,76 @@ p.page-sub{color:var(--ink-soft);margin:0 0 28px;max-width:640px;}
   gap:2px 8px;
 }
 .material-item:last-child{border-bottom:0;}
-.material-item a{font-weight:500;}
+.material-item a{font-weight:500;overflow-wrap:anywhere;}
 .material-meta{
   font-family:"IBM Plex Mono",ui-monospace,monospace;
   font-size:10.5px;
   color:var(--rail);
-  white-space:nowrap;
 }
+
+.picks{margin:0 0 34px;}
+.picks h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600;margin:0 0 6px;}
+
+/* ---------- filter chips, counts ---------- */
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;}
+.chip{
+  font:inherit;
+  font-size:13px;
+  padding:6px 12px;
+  border:1px solid var(--hair);
+  border-radius:999px;
+  background:#fff;
+  color:var(--ink-soft);
+  cursor:pointer;
+}
+.chip:hover{border-color:var(--spruce);}
+.chip span{color:var(--rail);font-variant-numeric:tabular-nums;}
+.chip[aria-pressed="true"]{background:var(--spruce-deep);border-color:var(--spruce-deep);color:#fff;}
+.chip[aria-pressed="true"] span{color:#cfe3da;}
+.chip:focus-visible,.more:focus-visible,summary:focus-visible{outline:2px solid var(--spruce);outline-offset:2px;}
+.controls label{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--ink-soft);}
+.count{font-size:13px;color:var(--rail);margin:0 0 16px;}
+.more{
+  font:inherit;
+  font-size:14px;
+  margin-top:20px;
+  padding:9px 18px;
+  border:1px solid var(--spruce);
+  border-radius:4px;
+  background:#fff;
+  color:var(--spruce);
+  cursor:pointer;
+}
+.status-bar summary{cursor:pointer;}
+.source-list{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:8px;}
+.job-when .soon{color:var(--flag-red);font-weight:600;}
+
+/* ---------- job-site list ---------- */
+
+.site-groups{columns:2;column-gap:36px;}
+.site-group{break-inside:avoid;margin:0 0 24px;}
+.site-group h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:15.5px;font-weight:600;margin:0 0 4px;}
+.site-group p{font-size:13px;margin:0 0 6px;}
+.site-group ul{list-style:none;margin:0;padding:0;}
+.site-group li{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--hair);font-size:13.5px;}
+.site-group .where{margin-left:auto;font-size:12px;color:var(--rail);}
+.site-group .live{font-size:11px;color:var(--spruce-deep);background:var(--tint);padding:1px 6px;border-radius:3px;}
+.down{opacity:.6;}
+
+/* ---------- infrastructure directory ---------- */
+
+.country{font-family:"IBM Plex Serif",Georgia,serif;font-size:17px;font-weight:600;margin:24px 0 4px;}
+.country span{font-family:"IBM Plex Sans",sans-serif;font-size:13px;font-weight:400;color:var(--rail);}
+.infra{list-style:none;margin:0;padding:0;}
+.infra-item{display:grid;grid-template-columns:1fr 190px;gap:4px 20px;padding:11px 0;border-bottom:1px solid var(--hair);font-size:14px;}
+.infra-item>div{min-width:0;}
+.infra-item a{font-weight:600;}
+.infra-item .inst{color:var(--ink-soft);margin-left:8px;}
+.infra-item p{margin:3px 0 0;font-size:13.5px;color:var(--ink-soft);}
+.infra-item .side{display:flex;flex-direction:column;align-items:flex-end;gap:4px 10px;text-align:right;font-size:12px;color:var(--rail);}
+.infra-item .tag{background:var(--tint);color:var(--spruce-deep);padding:2px 7px;border-radius:3px;font-weight:500;}
+.infra-item .flag{color:var(--flag-red);}
 
 /* ---------- footer ---------- */
 
@@ -295,7 +334,9 @@ footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
 /* ---------- responsive ---------- */
 
 @media (max-width:640px){
+  .site-groups{columns:1;}
   .job-card{grid-template-columns:1fr;}
   .job-when{grid-row:auto;grid-column:1;text-align:left;margin-top:6px;}
-  .res-grid{grid-template-columns:1fr;}
+  .infra-item{grid-template-columns:1fr;}
+  .infra-item .side{text-align:left;flex-direction:row;flex-wrap:wrap;align-items:center;}
 }

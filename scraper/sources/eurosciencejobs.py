@@ -41,7 +41,7 @@ def fetch():
             "location": "",
             "url": BASE_URL + href,
             "posted_date": None,
-            "tags": [],
+            "text": "bioinformatics",  # already the bioinformatics category
         })
 
     return jobs

@@ -3,15 +3,15 @@ name: Update jobs and training feeds
 on:
   schedule:
     # 23:00 UTC = 00:00 CET (winter). GitHub Actions cron is always UTC and
-    # doesn't follow daylight saving, so this drifts to 01:00 CEST in
-    # summer -- "close to midnight Stockholm time" year-round, not exact
-    # to the minute in both seasons. See README for the precise-timezone
-    # upgrade path if that ever matters.
+    # doesn't follow daylight saving, so this drifts to 01:00 CEST in summer.
     - cron: "0 23 * * *"
   workflow_dispatch: {}  # allows manual "Run workflow" from the Actions tab
 
 permissions:
   contents: write
+
+concurrency:
+  group: data-updates  # shared with check-links.yml, so the two never push at once
 
 jobs:
   scrape:
@@ -26,8 +26,18 @@ jobs:
       - name: Install dependencies
         run: pip install -r scraper/requirements.txt
 
+      - name: Run tests
+        continue-on-error: true  # a failing test should be seen, not stop the nightly update
+        run: python -m unittest discover -s scraper/tests
+
       - name: Run jobs scraper
         run: python scraper/run.py
+        env:
+          # Optional free API keys. Sources without a key are skipped.
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
 
       - name: Run training-materials scraper
         run: python scraper/run_training.py

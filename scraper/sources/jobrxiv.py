@@ -16,10 +16,11 @@ nested "Full-time"-style <span>); org/location/date live in their own
 
 from bs4 import BeautifulSoup, NavigableString
 
-from fetchutil import get
+from fetchutil import fetch_each, get
 
 SOURCE_NAME = "jobRxiv"
-SEARCH_URL = "https://jobrxiv.org/?search_keywords=bioinformatics"
+SEARCH_URL = "https://jobrxiv.org/"
+QUERIES = ["bioinformatics", "computational biology", "genomics", "machine learning"]
 
 
 def _title_text(h4):
@@ -42,9 +43,8 @@ def _meta_text(li, css_class):
     return el.get_text(strip=True)
 
 
-def fetch():
-    resp = get(SEARCH_URL)
-    soup = BeautifulSoup(resp.text, "html.parser")
+def parse(html):
+    soup = BeautifulSoup(html, "html.parser")
 
     jobs = []
     for li in soup.select("li.job_listing"):
@@ -70,4 +70,10 @@ def fetch():
             "tags": tags,
         })
 
+    return jobs
+
+
+def fetch():
+    jobs, _ = fetch_each(
+        QUERIES, lambda q: parse(get(SEARCH_URL, params={"search_keywords": q}).text), lambda q: q)
     return jobs

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bioinfo Jobs Hub — Worldwide Bioinformatics Jobs</title>
-<meta name="description" content="Auto-updated, worldwide bioinformatics job board, plus training materials and infrastructure directories.">
+<meta name="description" content="Worldwide bioinformatics, sequencing, AI and LLM jobs, updated nightly, with links to job sites in every region.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500;600&display=swap" rel="stylesheet">
@@ -27,35 +27,43 @@
 <main>
   <div class="wrap">
     <h1 class="page-title">Bioinformatics Jobs</h1>
-    <p class="page-sub">Aggregated automatically every night from open, scrape-friendly sources — academic, infrastructure, and industry postings from around the world. Not a substitute for LinkedIn/Indeed searches (see below), but a fast daily scan.</p>
+    <p class="page-sub">Bioinformatics, sequencing, AI and LLM jobs from open boards, institutes and companies worldwide, collected every night. For sites that don't allow collection, use the <a href="#elsewhere">job-site list</a> below.</p>
 
-    <div class="status-bar" id="status-bar">
-      <span>Loading status…</span>
-    </div>
+    <div class="status-bar" id="status-bar"><span>Loading status…</span></div>
+
+    <div class="chips" id="topic-chips" role="group" aria-label="Topic"></div>
 
     <div class="controls">
-      <input type="search" id="search" placeholder="Search title, organisation, keyword…">
-      <select id="filter-source"><option value="">All sources</option></select>
-      <select id="filter-recency">
+      <input type="search" id="search" aria-label="Search jobs" placeholder="Search title, employer, place, keyword…">
+      <select id="filter-level" aria-label="Career level">
+        <option value="">Any level</option>
+        <option>PhD</option><option>Postdoc</option><option>Faculty / PI</option>
+        <option>Staff / industry</option><option>Internship / trainee</option>
+      </select>
+      <select id="filter-source" aria-label="Source"><option value="">All sources</option></select>
+      <select id="filter-recency" aria-label="Posted">
         <option value="">Any time</option>
         <option value="7">Last 7 days</option>
         <option value="14">Last 14 days</option>
         <option value="30">Last 30 days</option>
       </select>
+      <select id="sort" aria-label="Sort by">
+        <option value="new">Newest first</option>
+        <option value="deadline">Closing soonest</option>
+      </select>
+      <label><input type="checkbox" id="only-remote"> Remote only</label>
+      <label><input type="checkbox" id="show-weak"> Include loosely related</label>
     </div>
 
-    <div class="job-list" id="job-list">
-      <p class="empty-state">Loading jobs…</p>
-    </div>
+    <p class="count" id="result-count" aria-live="polite"></p>
+    <div class="job-list" id="job-list"><p class="empty-state">Loading jobs…</p></div>
+    <button type="button" class="more" id="more" hidden>Show more jobs</button>
 
-    <section class="elsewhere">
-      <h2>Search elsewhere</h2>
-      <p>LinkedIn and Indeed actively block automated scraping, so they aren't aggregated above — but here are pre-built searches:</p>
-      <ul>
-        <li><a href="https://www.linkedin.com/jobs/search/?keywords=bioinformatics" target="_blank" rel="noopener">LinkedIn — bioinformatics jobs</a></li>
-        <li><a href="https://www.indeed.com/jobs?q=bioinformatics" target="_blank" rel="noopener">Indeed — bioinformatics jobs (worldwide)</a></li>
-        <li><a href="https://www.glassdoor.com/Job/bioinformatics-jobs-SRCH_KO0,14.htm" target="_blank" rel="noopener">Glassdoor — bioinformatics jobs</a></li>
-      </ul>
+    <section class="elsewhere" id="elsewhere">
+      <h2>More job sites</h2>
+      <p>Pick a search. Sites marked "search filled in" open straight on the results.</p>
+      <div class="chips" id="site-search" role="group" aria-label="Search term for job sites"></div>
+      <div class="site-groups" id="site-groups"></div>
     </section>
   </div>
 </main>
@@ -67,6 +75,7 @@
   </div>
 </footer>
 
+<script src="assets/common.js"></script>
 <script src="assets/site.js"></script>
 </body>
 </html>

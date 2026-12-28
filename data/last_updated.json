@@ -3,7 +3,7 @@
   "sources": {
     "jobRxiv": {
       "status": "ok",
-      "count": 25,
+      "count": 23,
       "last_success": "2026-12-27T02:20:21.684635+00:00"
     },
     "Nature Careers": {
@@ -11,14 +11,9 @@
       "count": 20,
       "last_success": "2026-12-27T02:20:21.684635+00:00"
     },
-    "EURAXESS": {
-      "status": "ok",
-      "count": 10,
-      "last_success": "2026-12-27T02:20:21.684635+00:00"
-    },
     "SciLifeLab": {
       "status": "ok",
-      "count": 27,
+      "count": 26,
       "last_success": "2026-12-27T02:20:21.684635+00:00"
     },
     "EuroScienceJobs": {
