@@ -5,6 +5,8 @@ Named `fetchutil` rather than `http` deliberately -- a same-named local
 module would shadow Python's stdlib `http` package.
 """
 
+import time
+
 import requests
 
 HEADERS = {
@@ -22,19 +24,27 @@ class SourceSkipped(Exception):
     """Raised by a source that is switched off (e.g. no API key configured)."""
 
 
-def get(url, headers=None, **kwargs):
-    resp = requests.get(url, headers={**HEADERS, **(headers or {})}, timeout=TIMEOUT, **kwargs)
+def _request(method, url, **kwargs):
+    """One request, with a single slower retry if the site says it's busy.
+
+    Only one: a site that still answers 429/503 after waiting is telling us
+    to go away, and the source should report a failure instead of insisting.
+    """
+    resp = requests.request(method, url, timeout=TIMEOUT, **kwargs)
+    if resp.status_code in (429, 503):
+        wait = resp.headers.get("Retry-After", "")
+        time.sleep(min(int(wait), 60) if wait.isdigit() else 20)
+        resp = requests.request(method, url, timeout=TIMEOUT, **kwargs)
     resp.raise_for_status()
     return resp
+
+
+def get(url, headers=None, **kwargs):
+    return _request("GET", url, headers={**HEADERS, **(headers or {})}, **kwargs)
 
 
 def post_json(url, payload):
-    resp = requests.post(
-        url, json=payload, timeout=TIMEOUT,
-        headers={**HEADERS, "Accept": "application/json"},
-    )
-    resp.raise_for_status()
-    return resp
+    return _request("POST", url, json=payload, headers={**HEADERS, "Accept": "application/json"})
 
 
 def fetch_each(items, fetch_one, label):
@@ -45,7 +55,9 @@ def fetch_each(items, fetch_one, label):
     still shows up as a failure.
     """
     jobs, problems = [], []
-    for item in items:
+    for n, item in enumerate(items):
+        if n:
+            time.sleep(1)  # don't hit one site in a burst
         try:
             jobs.extend(fetch_one(item))
         except Exception as exc:  # noqa: BLE001
