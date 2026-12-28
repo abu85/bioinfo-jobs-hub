@@ -1,0 +1,587 @@
+{
+ "searches": [
+  {
+   "label": "Bioinformatics",
+   "q": "bioinformatics"
+  },
+  {
+   "label": "Computational biology",
+   "q": "computational biology"
+  },
+  {
+   "label": "NGS",
+   "q": "NGS bioinformatics"
+  },
+  {
+   "label": "Genomics",
+   "q": "genomics sequencing"
+  },
+  {
+   "label": "Single-cell",
+   "q": "single cell genomics"
+  },
+  {
+   "label": "Metagenomics",
+   "q": "metagenomics"
+  },
+  {
+   "label": "AI in biology",
+   "q": "machine learning biology"
+  },
+  {
+   "label": "LLM",
+   "q": "LLM life sciences"
+  },
+  {
+   "label": "AI agents",
+   "q": "AI agents biology"
+  }
+ ],
+ "groups": [
+  {
+   "title": "General search engines",
+   "note": "These block automated collection, so search them directly.",
+   "sites": [
+    {
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords={q}",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Indeed",
+     "url": "https://www.indeed.com/jobs?q={q}",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Google Jobs",
+     "url": "https://www.google.com/search?q={q}+jobs",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Glassdoor",
+     "url": "https://www.glassdoor.com/Job/bioinformatics-jobs-SRCH_KO0,14.htm",
+     "where": "Worldwide"
+    }
+   ]
+  },
+  {
+   "title": "Bioinformatics communities",
+   "note": "Small boards where nearly every post is relevant.",
+   "sites": [
+    {
+     "name": "ISCB Career Center",
+     "url": "https://careers.iscb.org/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Biostars jobs",
+     "url": "https://www.biostars.org/t/Jobs/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Bioinformatics CRO job board",
+     "url": "https://www.bioinformaticscro.com/bioinformatics-jobs/",
+     "where": "Worldwide, remote"
+    },
+    {
+     "name": "jobRxiv bioinformatics",
+     "url": "https://jobrxiv.org/job-category/bioinfo/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "EvolDir",
+     "url": "https://evol.mcmaster.ca/evoldir.html",
+     "where": "Worldwide"
+    },
+    {
+     "name": "nf-core community",
+     "url": "https://nf-co.re/join",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Galaxy community",
+     "url": "https://galaxyproject.org/careers/",
+     "where": "Worldwide"
+    }
+   ]
+  },
+  {
+   "title": "AI, LLM and agentic AI",
+   "note": "AI-first roles, including AI for drug discovery.",
+   "sites": [
+    {
+     "name": "Himalayas remote jobs",
+     "url": "https://himalayas.app/jobs",
+     "where": "Remote"
+    },
+    {
+     "name": "Hacker News: Who is hiring?",
+     "url": "https://news.ycombinator.com/submitted?id=whoishiring",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Y Combinator jobs",
+     "url": "https://www.ycombinator.com/jobs",
+     "where": "Startups"
+    },
+    {
+     "name": "Wellfound",
+     "url": "https://wellfound.com/jobs",
+     "where": "Startups"
+    },
+    {
+     "name": "aijobs.net",
+     "url": "https://aijobs.net/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "ELLIS network",
+     "url": "https://ellis.eu/",
+     "where": "Europe"
+    },
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/careers",
+     "where": "AI lab"
+    },
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/about/careers/",
+     "where": "AI lab"
+    },
+    {
+     "name": "Isomorphic Labs",
+     "url": "https://job-boards.greenhouse.io/isomorphiclabs",
+     "where": "AI drug discovery"
+    },
+    {
+     "name": "Recursion",
+     "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals",
+     "where": "AI drug discovery"
+    },
+    {
+     "name": "Xaira",
+     "url": "https://job-boards.greenhouse.io/xairatherapeutics",
+     "where": "AI drug discovery"
+    },
+    {
+     "name": "Lila Sciences",
+     "url": "https://job-boards.greenhouse.io/lilasciences",
+     "where": "AI for science"
+    },
+    {
+     "name": "Arc Institute",
+     "url": "https://job-boards.greenhouse.io/arcinstitute",
+     "where": "AI and biology"
+    }
+   ]
+  },
+  {
+   "title": "Sequencing and genomics companies",
+   "note": "Instrument makers, service labs, diagnostics and pharma.",
+   "sites": [
+    {
+     "name": "Illumina",
+     "url": "https://www.illumina.com/company/careers.html",
+     "where": "Global"
+    },
+    {
+     "name": "Oxford Nanopore",
+     "url": "https://nanoporetech.com/",
+     "where": "UK"
+    },
+    {
+     "name": "PacBio",
+     "url": "https://www.pacb.com/company/careers/",
+     "where": "USA"
+    },
+    {
+     "name": "10x Genomics",
+     "url": "https://careers.10xgenomics.com/",
+     "where": "Global"
+    },
+    {
+     "name": "QIAGEN",
+     "url": "https://www.qiagen.com/",
+     "where": "Global"
+    },
+    {
+     "name": "BGI Group",
+     "url": "https://en.genomics.cn/",
+     "where": "China"
+    },
+    {
+     "name": "MGI Tech",
+     "url": "https://en.mgi-tech.com/",
+     "where": "Global"
+    },
+    {
+     "name": "Novogene",
+     "url": "https://www.novogene.com/",
+     "where": "Global"
+    },
+    {
+     "name": "Eurofins",
+     "url": "https://careers.smartrecruiters.com/Eurofins",
+     "where": "Global"
+    },
+    {
+     "name": "Element Biosciences",
+     "url": "https://job-boards.greenhouse.io/elementbiosciences",
+     "where": "USA"
+    },
+    {
+     "name": "Ultima Genomics",
+     "url": "https://job-boards.greenhouse.io/ultimagenomics",
+     "where": "USA"
+    },
+    {
+     "name": "Seqera",
+     "url": "https://seqera.io/careers/",
+     "where": "Spain, remote"
+    },
+    {
+     "name": "DNAnexus",
+     "url": "https://www.dnanexus.com/",
+     "where": "USA"
+    },
+    {
+     "name": "Roche",
+     "url": "https://careers.roche.com/",
+     "where": "Global"
+    },
+    {
+     "name": "AstraZeneca",
+     "url": "https://careers.astrazeneca.com/",
+     "where": "Global"
+    },
+    {
+     "name": "Novo Nordisk",
+     "url": "https://www.novonordisk.com/careers.html",
+     "where": "Global"
+    }
+   ]
+  },
+  {
+   "title": "Academic and research boards",
+   "note": "",
+   "sites": [
+    {
+     "name": "EURAXESS",
+     "url": "https://euraxess.ec.europa.eu/jobs/search",
+     "where": "Europe and beyond"
+    },
+    {
+     "name": "jobs.ac.uk",
+     "url": "https://www.jobs.ac.uk/search/?keywords={q}",
+     "where": "UK, worldwide"
+    },
+    {
+     "name": "Nature Careers",
+     "url": "https://www.nature.com/naturecareers/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Science Careers",
+     "url": "https://jobs.sciencecareers.org/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "New Scientist Jobs",
+     "url": "https://jobs.newscientist.com/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Times Higher Education",
+     "url": "https://www.timeshighereducation.com/unijobs/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "Academic Positions",
+     "url": "https://academicpositions.com/",
+     "where": "Europe"
+    },
+    {
+     "name": "AcademicTransfer",
+     "url": "https://www.academictransfer.com/en/",
+     "where": "Netherlands"
+    },
+    {
+     "name": "FindAPhD",
+     "url": "https://www.findaphd.com/phds/?Keywords={q}",
+     "where": "Worldwide"
+    },
+    {
+     "name": "FindAPostDoc",
+     "url": "https://www.findapostdoc.com/",
+     "where": "Worldwide"
+    },
+    {
+     "name": "HigherEdJobs",
+     "url": "https://www.higheredjobs.com/",
+     "where": "USA"
+    },
+    {
+     "name": "Academic Jobs Online",
+     "url": "https://academicjobsonline.org/ajo",
+     "where": "Worldwide"
+    }
+   ]
+  },
+  {
+   "title": "Nordic countries",
+   "note": "",
+   "sites": [
+    {
+     "name": "Platsbanken",
+     "url": "https://arbetsformedlingen.se/platsbanken/annonser?q={q}",
+     "where": "Sweden"
+    },
+    {
+     "name": "SciLifeLab",
+     "url": "https://www.scilifelab.se/career/",
+     "where": "Sweden"
+    },
+    {
+     "name": "SLU",
+     "url": "https://www.slu.se/om-slu/jobba-pa-slu/",
+     "where": "Sweden"
+    },
+    {
+     "name": "Karolinska Institutet",
+     "url": "https://ki.se/en/about-ki/jobs-at-ki",
+     "where": "Sweden"
+    },
+    {
+     "name": "Uppsala University",
+     "url": "https://www.uu.se/en/about-uu/join-us",
+     "where": "Sweden"
+    },
+    {
+     "name": "Lund University",
+     "url": "https://www.lunduniversity.lu.se/about-university/work-lund-university",
+     "where": "Sweden"
+    },
+    {
+     "name": "Jobbnorge",
+     "url": "https://www.jobbnorge.no/en",
+     "where": "Norway"
+    },
+    {
+     "name": "University of Copenhagen",
+     "url": "https://employment.ku.dk/",
+     "where": "Denmark"
+    },
+    {
+     "name": "Aarhus University",
+     "url": "https://international.au.dk/about/profile/vacant-positions",
+     "where": "Denmark"
+    },
+    {
+     "name": "Jobly",
+     "url": "https://www.jobly.fi/en",
+     "where": "Finland"
+    }
+   ]
+  },
+  {
+   "title": "Rest of Europe",
+   "note": "",
+   "sites": [
+    {
+     "name": "EMBL and EMBL-EBI",
+     "url": "https://embl.wd103.myworkdayjobs.com/EMBL",
+     "where": "Europe"
+    },
+    {
+     "name": "Wellcome Sanger Institute",
+     "url": "https://sanger.wd103.myworkdayjobs.com/WellcomeSangerInstitute",
+     "where": "UK"
+    },
+    {
+     "name": "Max Planck Society",
+     "url": "https://www.mpg.de/jobboard",
+     "where": "Germany"
+    },
+    {
+     "name": "Helmholtz Association",
+     "url": "https://www.helmholtz.de/en/",
+     "where": "Germany"
+    },
+    {
+     "name": "academics.com",
+     "url": "https://www.academics.com/",
+     "where": "Germany"
+    },
+    {
+     "name": "CNRS",
+     "url": "https://emploi.cnrs.fr/",
+     "where": "France"
+    },
+    {
+     "name": "INRAE",
+     "url": "https://jobs.inrae.fr/en",
+     "where": "France"
+    },
+    {
+     "name": "SFBI",
+     "url": "https://www.sfbi.fr/",
+     "where": "France"
+    },
+    {
+     "name": "SIB",
+     "url": "https://www.sib.swiss/",
+     "where": "Switzerland"
+    },
+    {
+     "name": "CRG",
+     "url": "https://www.crg.eu/",
+     "where": "Spain"
+    }
+   ]
+  },
+  {
+   "title": "North America",
+   "note": "",
+   "sites": [
+    {
+     "name": "Broad Institute",
+     "url": "https://broadinstitute.avature.net/careers",
+     "where": "USA"
+    },
+    {
+     "name": "USAJOBS (NIH, CDC, FDA, USDA)",
+     "url": "https://www.usajobs.gov/Search/Results?k={q}",
+     "where": "USA"
+    },
+    {
+     "name": "BioSpace",
+     "url": "https://jobs.biospace.com/",
+     "where": "USA"
+    },
+    {
+     "name": "Texas A&M molecular biology jobs",
+     "url": "https://www.txgen.tamu.edu/",
+     "where": "USA, worldwide"
+    },
+    {
+     "name": "Canadian Bioinformatics Hub",
+     "url": "https://bioinformatics.ca/hub/",
+     "where": "Canada"
+    },
+    {
+     "name": "University Affairs",
+     "url": "https://universityaffairs.ca/search-job/",
+     "where": "Canada"
+    }
+   ]
+  },
+  {
+   "title": "Asia, Middle East and Oceania",
+   "note": "",
+   "sites": [
+    {
+     "name": "JREC-IN",
+     "url": "https://jrecin.jst.go.jp/",
+     "where": "Japan"
+    },
+    {
+     "name": "RIKEN",
+     "url": "https://www.riken.jp/en/careers/",
+     "where": "Japan"
+    },
+    {
+     "name": "A*STAR",
+     "url": "https://www.a-star.edu.sg/",
+     "where": "Singapore"
+    },
+    {
+     "name": "MyCareersFuture",
+     "url": "https://www.mycareersfuture.gov.sg/search?search={q}",
+     "where": "Singapore"
+    },
+    {
+     "name": "JobsDB",
+     "url": "https://hk.jobsdb.com/",
+     "where": "Hong Kong"
+    },
+    {
+     "name": "Naukri",
+     "url": "https://www.naukri.com/bioinformatics-jobs",
+     "where": "India"
+    },
+    {
+     "name": "BioTecNika",
+     "url": "https://www.biotecnika.org/",
+     "where": "India"
+    },
+    {
+     "name": "Bdjobs",
+     "url": "https://www.bdjobs.com/",
+     "where": "Bangladesh"
+    },
+    {
+     "name": "icddr,b",
+     "url": "https://www.icddrb.org/",
+     "where": "Bangladesh"
+    },
+    {
+     "name": "KAUST",
+     "url": "https://www.kaust.edu.sa/",
+     "where": "Saudi Arabia"
+    },
+    {
+     "name": "SEEK",
+     "url": "https://www.seek.com.au/bioinformatics-jobs",
+     "where": "Australia"
+    },
+    {
+     "name": "SEEK New Zealand",
+     "url": "https://www.seek.co.nz/bioinformatics-jobs",
+     "where": "New Zealand"
+    }
+   ]
+  },
+  {
+   "title": "Africa and Latin America",
+   "note": "",
+   "sites": [
+    {
+     "name": "H3ABioNet",
+     "url": "https://www.h3abionet.org/",
+     "where": "Pan-African"
+    },
+    {
+     "name": "ILRI",
+     "url": "https://www.ilri.org/",
+     "where": "Kenya, Ethiopia"
+    },
+    {
+     "name": "CGIAR",
+     "url": "https://www.cgiar.org/",
+     "where": "Global South"
+    },
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/careers",
+     "where": "Global"
+    },
+    {
+     "name": "CareerJunction",
+     "url": "https://www.careerjunction.co.za/",
+     "where": "South Africa"
+    },
+    {
+     "name": "FAPESP",
+     "url": "https://fapesp.br/oportunidades/",
+     "where": "Brazil"
+    },
+    {
+     "name": "Computrabajo",
+     "url": "https://www.computrabajo.com/",
+     "where": "Latin America"
+    }
+   ]
+  }
+ ]
+}

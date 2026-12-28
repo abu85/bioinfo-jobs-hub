@@ -1,22 +1,15 @@
-"""Shared HTTP helper for source scrapers: a browser-like User-Agent and a
-short timeout, so one hanging site can't stall the whole nightly run.
+"""Shared HTTP helpers for source scrapers: ordinary headers and a short
+timeout, so one hanging site can't stall the whole nightly run.
 
 Named `fetchutil` rather than `http` deliberately -- a same-named local
-module would shadow Python's stdlib `http` package (which `requests`
-itself depends on) for anything importing it from this directory.
+module would shadow Python's stdlib `http` package.
 """
+
+import time
 
 import requests
 
 HEADERS = {
-    # A plain custom bot UA got a clean 403 from EURAXESS specifically when
-    # run from GitHub Actions' runner IP (worked fine testing from a normal
-    # network) -- this fuller, ordinary-browser-shaped header set is the
-    # standard fix for basic bot-detection, but there's no guarantee it
-    # clears whatever EURAXESS is actually checking (IP reputation,
-    # datacenter-range blocking, etc. wouldn't be fixed by headers alone).
-    # If EURAXESS keeps failing after this, treat it like NBIS/EBI: not
-    # reliably scrapeable, and drop it rather than keep fighting it.
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
         "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
@@ -27,7 +20,49 @@ HEADERS = {
 TIMEOUT = 20
 
 
-def get(url, **kwargs):
-    resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT, **kwargs)
+class SourceSkipped(Exception):
+    """Raised by a source that is switched off (e.g. no API key configured)."""
+
+
+def _request(method, url, **kwargs):
+    """One request, with a single slower retry if the site says it's busy.
+
+    Only one: a site that still answers 429/503 after waiting is telling us
+    to go away, and the source should report a failure instead of insisting.
+    """
+    resp = requests.request(method, url, timeout=TIMEOUT, **kwargs)
+    if resp.status_code in (429, 503):
+        wait = resp.headers.get("Retry-After", "")
+        time.sleep(min(int(wait), 60) if wait.isdigit() else 20)
+        resp = requests.request(method, url, timeout=TIMEOUT, **kwargs)
     resp.raise_for_status()
     return resp
+
+
+def get(url, headers=None, **kwargs):
+    return _request("GET", url, headers={**HEADERS, **(headers or {})}, **kwargs)
+
+
+def post_json(url, payload):
+    return _request("POST", url, json=payload, headers={**HEADERS, "Accept": "application/json"})
+
+
+def fetch_each(items, fetch_one, label):
+    """Run fetch_one over items, tolerating individual failures.
+
+    Returns (jobs, problems). Raises only if every single item failed, so a
+    board that moved doesn't take its whole source down -- but a real outage
+    still shows up as a failure.
+    """
+    jobs, problems = [], []
+    for n, item in enumerate(items):
+        if n:
+            time.sleep(1)  # don't hit one site in a burst
+        try:
+            jobs.extend(fetch_one(item))
+        except Exception as exc:  # noqa: BLE001
+            problems.append(f"{label(item)}: {exc}")
+            print(f"  [warn] {label(item)}: {exc}")
+    if problems and len(problems) == len(items):
+        raise RuntimeError("; ".join(problems)[:300])
+    return jobs, problems

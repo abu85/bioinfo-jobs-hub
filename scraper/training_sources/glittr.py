@@ -21,6 +21,8 @@ API_URL = "https://glittr.org/api/list"
 
 MIN_STARS = 5
 MAX_PER_TOPIC = 8
+# Topics where the field moves fastest get a longer list.
+MAX_FOR = {"Large language models": 20, "Artificial intelligence": 20, "Machine learning": 15, "Next generation sequencing": 15}
 
 
 def fetch():
@@ -39,7 +41,7 @@ def fetch():
             ]
             repos.sort(key=lambda r: r.get("stargazers") or 0, reverse=True)
 
-            for repo in repos[:MAX_PER_TOPIC]:
+            for repo in repos[:MAX_FOR.get(topic_name, MAX_PER_TOPIC)]:
                 title = repo.get("description") or repo.get("name") or "Untitled resource"
                 author = (repo.get("author") or {}).get("display_name", "")
 

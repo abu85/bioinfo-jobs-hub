@@ -29,35 +29,33 @@ Run it the same way as the jobs scraper: `python scraper/run_training.py` from t
 
 ## Job sources
 
-| Source | Method | Notes |
-|---|---|---|
-| [jobRxiv](https://jobrxiv.org/) | HTML (keyword search) | Their RSS feeds are served but empty; the search results page works fine. |
-| [Nature Careers](https://www.nature.com/naturecareers/) | RSS | `jobsrss/?keywords=bioinformatics` — reliable, structured. |
-| [EURAXESS](https://euraxess.ec.europa.eu/) | HTML (keyword search) | European research positions; anchored on the stable `/jobs/<id>` link pattern. |
-| [SciLifeLab](https://www.scilifelab.se/career/) | HTML | Sweden-specific but heavily bioinformatics/computational-biology flavoured. |
-| [EuroScienceJobs](https://www.eurosciencejobs.com/) | HTML (bioinformatics category) | |
-| [bioinformatics.org](https://www.bioinformatics.org/jobs/) | HTML (forum-based board) | Its jobs board is a forum; title/date are scraped from the thread listing. |
-| [Max Planck Society](https://www.mpg.de/jobboard) | RSS, keyword-filtered | Feed covers every field the Society works in, not just biology, so entries are filtered client-side against a bioinformatics/computational-biology keyword list rather than trusted as pre-filtered. |
+| Source | Method |
+|---|---|
+| EMBL / EMBL-EBI and Wellcome Sanger | Workday's JSON endpoint (undocumented, so it may change) |
+| Company career pages (22 Greenhouse boards plus Eurofins) | Public Greenhouse and SmartRecruiters APIs; edit `company_boards.py` to add more |
+| SciLifeLab, EuroScienceJobs, jobRxiv, bioinformatics.org, jobs.ac.uk | HTML |
+| Platsbanken (Sweden) | Official JobTech API |
+| Max Planck Society, Nature Careers, Science Careers | RSS |
+| Himalayas (remote jobs) | Open search API |
+| Adzuna (19 countries), USAJOBS | Official APIs, **optional**: need free keys |
 
-**Deliberately not scraped: LinkedIn, Indeed, Academic Positions, PostdocJobs.com.** All explicitly prohibit automated scraping and/or run active anti-bot defenses (Indeed and PostdocJobs.com return HTTP 403 to a plain fetch; Academic Positions sits behind a Cloudflare bot challenge). Automating against these would break repeatedly and risk the scraper's IP getting blocked. `index.html` links to pre-built searches on LinkedIn/Indeed/Glassdoor instead.
+**Optional keys.** Under Settings > Secrets and variables > Actions, add `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` (from developer.adzuna.com), and/or `USAJOBS_EMAIL` and `USAJOBS_API_KEY` (from developer.usajobs.gov). Without them those sources are skipped.
 
-**Tried and dropped, worth re-checking later:**
-- **NBIS** — `/about/work-with-us` currently has no job listings in the static HTML (likely rendered client-side or hosted elsewhere).
-- **EMBL-EBI, Wellcome Sanger** — both redirect their actual listings to Workday-hosted ATS pages (`*.wd103.myworkdayjobs.com`), which are JS-rendered and not reliably scrapeable with a plain HTTP request. The same is likely true of other large institutes on Workday (e.g. Broad Institute, which returned HTTP 403 directly).
-- **Academic Jobs Online** — has real static-HTML listings, but its field/category codes aren't self-explanatory in the page source and the one guessed (`field=13`) turned out to be physics/math faculty positions, not life sciences. Worth adding once the correct bioinformatics/computational-biology field code is identified.
-- **HigherEdJobs** — returned a near-empty 212-byte response, suggesting the real content loads via JS.
+**Deliberately not scraped:** LinkedIn, Indeed, Academic Positions and PostdocJobs.com block automation. EURAXESS was dropped in December 2026: its robots.txt disallows `/jobs/*` and parameterised searches, and it ignored the keyword, so it was returning unrelated posts. All are linked under "More job sites" instead.
 
-Each source module in `scraper/sources/` is wrapped in a try/except by `scraper/run.py`, so one source breaking (a site redesign, a network blip) doesn't take down the whole nightly run — it falls back to that source's last-known-good jobs (up to the 45-day expiry window) and records the failure in `data/last_updated.json`, which the site surfaces honestly rather than silently.
+**Relevance.** `scraper/relevance.py` tags every job by topic and career level, and marks it strong or weak. The site hides weak matches unless the visitor ticks "Include loosely related".
+
+A job stays listed while its source still shows it and its deadline hasn't passed. If a source breaks, its last good jobs stay up for 14 days.
 
 ## Adding a new source
 
-1. Create `scraper/sources/<name>.py` with a `SOURCE_NAME` string and a `fetch()` function returning a list of dicts: `{title, org, location, url, posted_date, tags}` (all but `title`/`url` may be blank strings/None/[]).
+1. Create `scraper/sources/<name>.py` with a `SOURCE_NAME` string and a `fetch()` function returning a list of dicts: `{title, org, location, url, posted_date, deadline, text, tags}` (only `title` and `url` are required; `text` is used for relevance, not shown). Set `STRICT = True` if the source lists jobs from every field.
 2. Add it to the `SOURCES` list in `scraper/run.py`.
 3. Test locally: `pip install -r scraper/requirements.txt && python scraper/run.py`, then check `data/jobs.json`.
 
 ## Local testing
 
-Requires Python 3.9+ (this was developed without a local Python install available — the code is written and grounded against verified live HTML/RSS structure for each source, but hasn't been run end-to-end locally; test via `workflow_dispatch` in the Actions tab, or install Python locally and run `python scraper/run.py` from the repo root before relying on the schedule).
+`pip install -r scraper/requirements.txt`, then `python -m unittest discover -s scraper/tests` (offline) and `python scraper/run.py` (live).
 
 ## Update schedule
 
@@ -67,4 +65,10 @@ Nightly at 23:00 UTC (00:00 CET). GitHub Actions cron is UTC-only and doesn't ob
 
 - `index.html` — the auto-updated jobs board.
 - `training.html` — the auto-updated training-materials list (see "Training materials" above; source is Glittr.org, not hand-maintained).
-- `infrastructure.html` — curated, representative (not exhaustive) directory of bioinformatics infrastructure worldwide: international bodies, national infrastructures, university core facilities. Still hand-maintained — edit the HTML directly and add a `.res-card` block in the relevant category.
+- `infrastructure.html` — searchable directory, read from `data/infrastructure.csv`. To add an entry, add a row. The `source` column records where each entry came from.
+
+The "More job sites" list is in `data/job_sites.json`; `{q}` in a URL is replaced by the chosen search.
+
+## Link checks
+
+`.github/workflows/check-links.yml` tests every directory and job-site link on Sundays and whenever either file changes. A link that fails twice in a row is dimmed on the site. Nothing is deleted automatically.

@@ -7,6 +7,8 @@ posting date is the last `<span>` inside `.node-header` (e.g. "August 29,
 already bioinformatics-specific.
 """
 
+import re
+
 from dateutil import parser as dateparser
 from bs4 import BeautifulSoup
 
@@ -26,6 +28,18 @@ def _parse_date(node):
         return None
 
 
+def split_title(raw):
+    """'Opportunity: <title> @ <org> -- <place>' -> (title, org, place)."""
+    title = re.sub(r"^(?:Opportunity|Job):\s*", "", raw)
+    if " @ " in title:  # the title itself may contain " -- ", so split at @ first
+        title, _, rest = title.partition(" @ ")
+        org, _, place = rest.partition(" -- ")
+    else:
+        org = ""
+        title, _, place = title.partition(" -- ")
+    return title.strip(), org.strip(), place.strip()
+
+
 def fetch():
     resp = get(LIST_URL)
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -36,13 +50,14 @@ def fetch():
         if not title_link or not title_link.get("href"):
             continue
 
+        title, org, place = split_title(title_link.get_text(strip=True))
         jobs.append({
-            "title": title_link.get_text(strip=True),
-            "org": "",  # embedded in the free-text posting body, not reliably structured
-            "location": "",
+            "title": title,
+            "org": org,
+            "location": place,
             "url": title_link["href"],
             "posted_date": _parse_date(node),
-            "tags": [],
+            "text": "bioinformatics",  # the whole board is on topic
         })
 
     return jobs

@@ -176,7 +176,7 @@
     "url": "https://neubias.github.io/training-resources",
     "repo_url": "https://github.com/NEUBIAS/training-resources",
     "author": "NEUBIAS",
-    "stars": 67,
+    "stars": 68,
     "source": "Glittr.org"
   },
   {
@@ -747,6 +747,36 @@
     "repo_url": "https://github.com/NBISweden/workshop-ngsintro",
     "author": "NBIS - National Bioinformatics Infrastructure Sweden",
     "stars": 20,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Omics analysis",
+    "topic": "Next generation sequencing",
+    "title": "SIB course that introduces analysis of NGS data",
+    "url": "https://sib-swiss.github.io/sequencing-data-analysis-training/",
+    "repo_url": "https://github.com/sib-swiss/sequencing-data-analysis-training",
+    "author": "SIB Swiss Institute of Bioinformatics",
+    "stars": 18,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Omics analysis",
+    "topic": "Next generation sequencing",
+    "title": "Workshop for CNV analysis with Bioconductor",
+    "url": "https://waldronlab.io/CNVWorkshop",
+    "repo_url": "https://github.com/waldronlab/CNVWorkshop",
+    "author": "Waldron Lab at the CUNY SPH",
+    "stars": 17,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Omics analysis",
+    "topic": "Next generation sequencing",
+    "title": "Supports de cours de l'Ecole de Bioinformatique Aviesan - IFB - Inserm \"Initiation au traitement des données de génomique obtenues par séquençage à haut débit\"",
+    "url": "https://ifb-elixirfr.github.io/EBAII/",
+    "repo_url": "https://github.com/IFB-ElixirFr/EBAII",
+    "author": "Institut Français de Bioinformatique (IFB)",
+    "stars": 15,
     "source": "Glittr.org"
   },
   {
@@ -1616,7 +1646,7 @@
     "url": "https://thealgorithms.github.io/Python/",
     "repo_url": "https://github.com/TheAlgorithms/Python",
     "author": "The Algorithms",
-    "stars": 227027,
+    "stars": 227044,
     "source": "Glittr.org"
   },
   {
@@ -1636,7 +1666,7 @@
     "url": "https://github.com/zhiwehu/Python-programming-exercises",
     "repo_url": "https://github.com/zhiwehu/Python-programming-exercises",
     "author": "Jeffrey Hu",
-    "stars": 30059,
+    "stars": 30063,
     "source": "Glittr.org"
   },
   {
@@ -1646,7 +1676,7 @@
     "url": "https://docs.python-guide.org",
     "repo_url": "https://github.com/realpython/python-guide",
     "author": "Real Python",
-    "stars": 29979,
+    "stars": 29982,
     "source": "Glittr.org"
   },
   {
@@ -1656,7 +1686,7 @@
     "url": "https://github.com/wesm/pydata-book",
     "repo_url": "https://github.com/wesm/pydata-book",
     "author": "Wes McKinney",
-    "stars": 25175,
+    "stars": 25171,
     "source": "Glittr.org"
   },
   {
@@ -1666,7 +1696,7 @@
     "url": "https://github.com/trekhleb/learn-python",
     "repo_url": "https://github.com/trekhleb/learn-python",
     "author": "Oleksii Trekhleb",
-    "stars": 18800,
+    "stars": 18805,
     "source": "Glittr.org"
   },
   {
@@ -1766,7 +1796,7 @@
     "url": "https://r4ds.hadley.nz",
     "repo_url": "https://github.com/hadley/r4ds",
     "author": "Hadley Wickham",
-    "stars": 5224,
+    "stars": 5226,
     "source": "Glittr.org"
   },
   {
@@ -1806,7 +1836,7 @@
     "url": "http://swirlstats.com",
     "repo_url": "https://github.com/swirldev/swirl",
     "author": "swirl development team",
-    "stars": 1230,
+    "stars": 1231,
     "source": "Glittr.org"
   },
   {
@@ -1846,7 +1876,7 @@
     "url": "https://rustlings.rust-lang.org",
     "repo_url": "https://github.com/rust-lang/rustlings",
     "author": "The Rust Programming Language",
-    "stars": 65175,
+    "stars": 65185,
     "source": "Glittr.org"
   },
   {
@@ -1856,7 +1886,7 @@
     "url": "https://google.github.io/comprehensive-rust/",
     "repo_url": "https://github.com/google/comprehensive-rust",
     "author": "Google",
-    "stars": 33787,
+    "stars": 33788,
     "source": "Glittr.org"
   },
   {
@@ -1946,7 +1976,7 @@
     "url": "https://leanpub.com/b/linux-devops-ebook-bundle",
     "repo_url": "https://github.com/bobbyiliev/introduction-to-bash-scripting",
     "author": "Bobby Iliev",
-    "stars": 6415,
+    "stars": 6416,
     "source": "Glittr.org"
   },
   {
@@ -1956,7 +1986,7 @@
     "url": "https://dsatcl.jeroenjanssens.com",
     "repo_url": "https://github.com/jeroenjanssens/data-science-at-the-command-line",
     "author": "Jeroen Janssens",
-    "stars": 3984,
+    "stars": 3985,
     "source": "Glittr.org"
   },
   {
@@ -2096,7 +2126,7 @@
     "url": "https://github.com/udlbook/udlbook",
     "repo_url": "https://github.com/udlbook/udlbook",
     "author": "udlbook",
-    "stars": 10262,
+    "stars": 10264,
     "source": "Glittr.org"
   },
   {
@@ -2126,7 +2156,7 @@
     "url": "https://datatalks.club/courses/de-zoomcamp",
     "repo_url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
     "author": "DataTalksClub",
-    "stars": 47625,
+    "stars": 47635,
     "source": "Glittr.org"
   },
   {
@@ -2136,7 +2166,7 @@
     "url": "https://github.com/GeostatsGuy/DataScienceInteractivePython",
     "repo_url": "https://github.com/GeostatsGuy/DataScienceInteractivePython",
     "author": "Michael Pyrcz",
-    "stars": 2586,
+    "stars": 2587,
     "source": "Glittr.org"
   },
   {
@@ -2206,7 +2236,7 @@
     "url": "https://mlabonne.github.io/blog/",
     "repo_url": "https://github.com/mlabonne/llm-course",
     "author": "Maxime Labonne",
-    "stars": 85981,
+    "stars": 86001,
     "source": "Glittr.org"
   },
   {
@@ -2266,7 +2296,7 @@
     "url": "https://github.com/instillai/TensorFlow-Course",
     "repo_url": "https://github.com/instillai/TensorFlow-Course",
     "author": "Instill AI",
-    "stars": 16234,
+    "stars": 16235,
     "source": "Glittr.org"
   },
   {
@@ -2276,7 +2306,7 @@
     "url": "https://mlcourse.ai",
     "repo_url": "https://github.com/Yorko/mlcourse.ai",
     "author": "Yury Kashnitsky",
-    "stars": 10829,
+    "stars": 10830,
     "source": "Glittr.org"
   },
   {
@@ -2336,7 +2366,77 @@
     "url": "https://github.com/upb-lea/reinforcement_learning_course_materials",
     "repo_url": "https://github.com/upb-lea/reinforcement_learning_course_materials",
     "author": "Paderborn University - LEA",
-    "stars": 1200,
+    "stars": 1201,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Statistics and machine learning",
+    "topic": "Machine learning",
+    "title": "Deep Learning for Coders, 2020, the website",
+    "url": "https://book.fast.ai",
+    "repo_url": "https://github.com/fastai/course20",
+    "author": "fast.ai",
+    "stars": 839,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Statistics and machine learning",
+    "topic": "Machine learning",
+    "title": "Online version of Bischl, B., Sonabend, R., Kotthoff, L., & Lang, M. (Eds.). (2024). \"Applied Machine Learning Using mlr3 in R\". CRC Press.",
+    "url": "https://mlr3book.mlr-org.com",
+    "repo_url": "https://github.com/mlr-org/mlr3book",
+    "author": "mlr-org",
+    "stars": 284,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Statistics and machine learning",
+    "topic": "Machine learning",
+    "title": "Manuscript of the book \"Supervised Machine Learning for Text Analysis in R\" by Emil Hvitfeldt and Julia Silge",
+    "url": "https://smltar.com",
+    "repo_url": "https://github.com/EmilHvitfeldt/smltar",
+    "author": "Emil Hvitfeldt",
+    "stars": 263,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Statistics and machine learning",
+    "topic": "Machine learning",
+    "title": "Source for book \"Feature Engineering A-Z\"",
+    "url": "https://feaz-book.com",
+    "repo_url": "https://github.com/EmilHvitfeldt/feature-engineering-az",
+    "author": "Emil Hvitfeldt",
+    "stars": 179,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Statistics and machine learning",
+    "topic": "Machine learning",
+    "title": "Website sources for Applied Machine Learning for Tabular Data",
+    "url": "https://aml4td.org",
+    "repo_url": "https://github.com/aml4td/website",
+    "author": "Applied Machine Learning for Tabular Data",
+    "stars": 172,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Statistics and machine learning",
+    "topic": "Machine learning",
+    "title": "Website and materials for tidymodels workshops",
+    "url": "https://workshops.tidymodels.org",
+    "repo_url": "https://github.com/tidymodels/workshops",
+    "author": "tidymodels",
+    "stars": 103,
+    "source": "Glittr.org"
+  },
+  {
+    "category": "Statistics and machine learning",
+    "topic": "Machine learning",
+    "title": "R/Pharma 2023 Conference workshop materials.",
+    "url": "https://nrennie.github.io/r-pharma-2023-tidymodels/",
+    "repo_url": "https://github.com/nrennie/r-pharma-2023-tidymodels",
+    "author": "Nicola Rennie",
+    "stars": 84,
     "source": "Glittr.org"
   },
   {
@@ -2346,7 +2446,7 @@
     "url": "https://allendowney.github.io/ThinkStats2/",
     "repo_url": "https://github.com/AllenDowney/ThinkStats2",
     "author": "Allen Downey",
-    "stars": 4252,
+    "stars": 4251,
     "source": "Glittr.org"
   },
   {
@@ -2366,7 +2466,7 @@
     "url": "https://compneuro.neuromatch.io",
     "repo_url": "https://github.com/NeuromatchAcademy/course-content",
     "author": "Neuromatch Academy",
-    "stars": 3181,
+    "stars": 3183,
     "source": "Glittr.org"
   },
   {
