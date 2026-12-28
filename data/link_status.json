@@ -1,0 +1,2041 @@
+{
+ "checked": "2026-12-28T01:28:48.155939+00:00",
+ "links": {
+  "https://www.ebi.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ncbi.nlm.nih.gov/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ddbj.nig.ac.jp/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://elixir-europe.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://tess.elixir-europe.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.iscb.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.mygoblet.org/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://globalbiodata.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://nf-co.re/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://galaxyproject.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.bioconductor.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ga4gh.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://nbis.se/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.scilifelab.se/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ngisweden.scilifelab.se/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.naiss.se/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uppmax.uu.se/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.pdc.kth.se/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.gu.se/en/core-facilities/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.scilifelab.se/units/clinical-genomics-goteborg/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://github.com/Clinical-Genomics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ki.se/forskning/barntumorbanken": {
+   "fails": 1,
+   "detail": "ReadTimeout"
+  },
+  "https://www.slubi.se/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.upsc.se/platforms/upsc-bioinformatics-facility.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://lnu.se/en/research/searchresearch/linnaeus-university-centre-for-ecology-and-evolution-in-microbial-model-systems/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://elixir.no/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://documentation.sigma2.no": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://hyperbrowser.uio.no/hb/": {
+   "fails": 1,
+   "detail": 503
+  },
+  "https://lifeportal.uio.no": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://immuneml.uio.no/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://usegalaxy.no/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://elixirdenmark.dk/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://www.bmc.med.ku.dk/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://globe.ku.dk/research/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.computerome.dk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.eng.ngc.dk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://biomed.au.dk/bioinformatics-core-facility/services": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.csc.fi/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.fimm.fi/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bioscience.fi/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.decode.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.denbi.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cloud.denbi.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.embl.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.mpg.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://qbic.life": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.medizin.uni-tuebingen.de/de/das-klinikum/einrichtungen/zentren/m3": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uni-giessen.de/de/fbz/fb08/Inst/bioinformatik/bcf": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uni-giessen.de/resolveuid/fe2a343c675e4010aa6b6a2e52bd1172": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uni-marburg.de/de/fb20/forschung/corefacilities/cf/genomics/bioinformatik": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://intranet.uni-augsburg.de/en/fakultaet/fai/informatik/prof/chair-biomedical-informatics-data-mining-and-data-analytics/bioinformatics-core-facility": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://uni-ulm.de/en/medical-faculty/research/core-facilities/bioinformatics-and-datamanagement": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://imb.de/core-facilities/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.biochem.mpg.de/de/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.age.mpg.de/66173/services": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.eva.mpg.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.mpcdf.mpg.de/services/supercomputing": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.hpc.bihealth.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.charite.de/en/research/research_support_services/research_infrastructure/science_it": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.fu-berlin.de/en/sites/high-performance-computing/index.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.rki.de/": {
+   "fails": 1,
+   "detail": "ReadTimeout"
+  },
+  "https://www.ccga.uni-kiel.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.itsc.uni-luebeck.de/dienstleistungen/omics.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://genomecenter.tu-dresden.de": {
+   "fails": 0,
+   "detail": "certificate problem"
+  },
+  "https://www.mls.ls.tum.de/daisybio/startseite/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://collab.dvb.bayern/display/LMUBioHPCGenomics/BioHPC+Genomics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.lrz.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://wiki.bwhpc.de/e/BinAC2": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.dkfz.de": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ghga.de": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.dzne.de/en": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.helmholtz-hiri.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.leibniz-hki.de/en": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uni-jena.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://galaxy-web.ipk-gatersleben.de": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://usegalaxy.eu": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cebitec.uni-bielefeld.de/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bicf.i-med.ac.at": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://forschungsinfrastruktur.bmfwf.gv.at/en/mapping/?id=4942": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://forschungsinfrastruktur.bmfwf.gv.at/de/fi/bioinformatik_823": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://forschungsinfrastruktur.bmfwf.gv.at/en/institution/university-of-applied-sciences-upper-austria_31?id=4056": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://clip.science": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.imp.ac.at/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://gmi.oeaw.ac.at/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://cemm.at/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.sib.swiss/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bsse.ethz.ch/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.bioinformatics.unibe.ch/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://fgcz.ch/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.id.uzh.ch/en/scienceit/infrastructure/sciencecloud.html": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://scicomp.ethz.ch/wiki/Euler": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.france-bioinformatique.fr/": {
+   "fails": 1,
+   "detail": 503
+  },
+  "https://ifb-elixirfr.gitlab.io/cluster/doc/cluster-desc/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://abims.sb-roscoff.fr": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://bioinfo.genotoul.fr/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.genouest.org": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://igdr.univ-rennes1.fr/en": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://bilille.univ-lille.fr/sitemap": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.sorbonne-universite.fr/plateformes-techniques/plateforme-de-bioinformatique-artbio": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ibmp.cnrs.fr/plateformes/bioinformatique/?lang=en": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.i2mc.inserm.fr/?p=4237": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://research.pasteur.fr/en/team/bioinformatics-and-biostatistics-hub/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://science.institut-curie.org/platforms/bioinformatics/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://discourse.rpbs.univ-paris-diderot.fr/c/ipop-up": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://galaxy.migale.inra.fr/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "http://galaxy.prabi.fr/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "http://services.cbib.u-bordeaux2.fr/galaxy/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://galaxy.mesocentre.uca.fr": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://www.ens-lyon.fr/PSMN/doku.php?id=en:accueil": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.iarc.fr": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://usegalaxy.fr/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://workflow4metabolomics.org/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://www.dtls.nl/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://www.rug.nl/research/genetics/genomicscoordinationcentre/?lang=en": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://lumc.nl/patientenzorg/expertisecentra/bioinformatica": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://wiki.alice.universiteitleiden.nl/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.surf.nl/en/services/compute/surf-research-cloud": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.wur.nl/en/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://vib.be/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://usegalaxy.be/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cmgg.be": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://galaxy.ugent.be/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.uclouvain.be/fr/plateformes-technologiques/bioinfo": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://giga-bioinfo.gitlabpages.uliege.be/docs/mass-storage-and-cluster/cluster/overview.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://rega.kuleuven.be/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://docs.vscentrum.be/en/latest/index.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ceci-hpc.be/clusters.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.sciensano.be/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uni.lu/lcsb-en/research-groups/bioinformatics-core/services/": {
+   "fails": 0,
+   "detail": 202
+  },
+  "https://www.inab.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.crg.eu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.bsc.es/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ibe.upf-csic.es": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.incliva.es/en/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ipb.csic.es/servicios/Bioinformatica/index.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://pistacho.ac.uma.es/galaxy-bitlab": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://biodata.pt/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://galaxy.bio.di.uminho.pt/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://elixir-italy.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://humantechnopole.it/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://gemelligenerator.it/facilities/bioinformatics/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://dbb.unipv.it": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://laniakea-elixir-it.github.io/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://w3.iss.it/site/aries/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "http://orione.crs4.it/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.tigem.it/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://dintor.eurac.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://elixir-czech.cz/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://usegalaxy.cz/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://repeatexplorer.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ceitec.eu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.mimuw.edu.pl/en": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://icm.edu.pl/en/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://genomics.ut.ee/en/about-us/estonian-biocentre": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://elixir.ut.ee/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://galaxy.hcemm.eu": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://elixir.mf.uni-lj.si/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://elixir-greece.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://motherbox.chemeng.ntua.gr/anastasia_dev/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "http://lisis.cs.ucy.ac.cy/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.sanger.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.earlham.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.bdi.ox.ac.uk/": {
+   "fails": 0,
+   "detail": 202
+  },
+  "https://www.medsci.ox.ac.uk/": {
+   "fails": 0,
+   "detail": 202
+  },
+  "https://www.cruk.cam.ac.uk/core-facilities/bioinformatics-core": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://docs.hpc.cam.ac.uk/hpc": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://genomics.ed.ac.uk/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://biology.ed.ac.uk/research/bioinformatics-support": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ed.ac.uk/institute-genetics-cancer/facilities/bioinformatics-analysis-core": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://sbc.shef.ac.uk": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://surrey.ac.uk/school-biosciences-medicine/facilities/bioinformatics-core-facility": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bmh.manchester.ac.uk/research/platforms/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cruk.manchester.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bci.qmul.ac.uk/core-services/bioinformatics": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://docs.hpc.qmul.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://lms.mrc.ac.uk/research-facility/bioinformatics-facility/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ucl.ac.uk/cancer": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.rc.ucl.ac.uk/docs/Clusters/Myriad/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://docs.er.kcl.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.crick.ac.uk/research/platforms-and-facilities/scientific-computing/technologies": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.qub.ac.uk/sites/core-technology-units/GenomicsCytometry": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ni-hpc.github.io/nihpc-documentation/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.liverpool.ac.uk/systems-molecular-and-integrative-biology/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://docs.bear.bham.ac.uk/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://bmrc-hpc-documentation.readthedocs.io/en/latest/": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://uod-hpc.readthedocs.io/en/latest/software/nextflow/": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://help.cropdiversity.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://www.beatson.gla.ac.uk": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://share-galaxy.ibers.aber.ac.uk/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "http://www.climb.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.hartree.stfc.ac.uk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://elixiruknode.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ucd.ie/itservices/ourservices/researchit/researchcomputing/sonichpc/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://ribogalaxy.ucc.ie/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://github.com/nf-core/configs/blob/master/docs/lugh.md": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.broadinstitute.org/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://terra.bio/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://wi.mit.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://igb.mit.edu/computing-resources/luria-cluster": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://pilm-bioinformatics.github.io/knowledgebase/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bioinformatics.sph.harvard.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://corefacilities.hms.harvard.edu/bioinformatics.md": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.rc.fas.harvard.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://huttenhower.sph.harvard.edu/galaxy/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://it.tufts.edu/high-performance-computing": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://unityhpc.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://research.yale.edu/cores/keck-bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://docs.ycrc.yale.edu/clusters/mccleary/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uvm.edu/larnermed/vigr/bioinformatics-shared-resource": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cshl.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://research.weill.cornell.edu/node/22094": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.biotech.cornell.edu/core-facilities-brc/facilities": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://labs.icahn.mssm.edu/minervalab/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.mskcc.org/research/ski": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.nygenome.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://services.rt.nyu.edu": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://it.stonybrook.edu/services/high-performance-computing": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://med.psu.edu/research/core-facilities/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://usegalaxy.org": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://galaxy.hyphy.org/": {
+   "fails": 1,
+   "detail": "ReadTimeout"
+  },
+  "https://veupathdb.org/veupathdb/app/galaxy-orientation": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://hpc.nih.gov/apps/nextflow.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://anvilproject.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://galaxytrakr.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://genelab.nasa.gov/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://scinet.usda.gov/guides/resources/ceres": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.janelia.org": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://help.rc.unc.edu/longleaf-cluster/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://lbc.unc.edu": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://brc.ncsu.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ncbiotech.org/resources/core-labs?page=9": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://docs.rcd.clemson.edu": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uab.edu/cores/ircp/bds": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://biotech.ufl.edu/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cancer.ufl.edu/research/shared-resources/bioinformatics-unit": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://wertheim.scripps.ufl.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.stjude.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cores.research.umich.edu/core/bioinformatics-core-brcf/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.vai.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.mcw.edu/departments/mellowes-institute/research-resources/bioinformatics-research-services": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://biotech.wisc.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.it.northwestern.edu/research/user-services/quest/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://biotech.illinois.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.rcac.purdue.edu/knowledge/negishi/gateway": {
+   "fails": 1,
+   "detail": 404
+  },
+  "http://z.umn.edu/metaproteomicsgateway": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://www.unmc.edu/bsbc/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://gonramp.wustl.edu/?page_id=1031": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.tacc.utexas.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://hpcweb.mdanderson.edu/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://www.bcm.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cpt.tamu.edu/galaxy-public/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://hpc.utdallas.edu/systems-resources/juno/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.colorado.edu/biofrontiers/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://www.uwyo.edu/arcc/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cyverse.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bioinformatics.ucdavis.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://csc.ucsc.edu/core": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cores.ucla.edu/cores-services-page": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://www.cedars-sinai.edu/research/cores/informatics-computing/resources.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cityofhope.org": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.sdsc.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.czbiohub.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://knightcampus.uoregon.edu/center-biomedical-data-science-facilities-and-resources": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://sciwiki.fredhutch.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://research.washington.edu/?p=3194": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://github.com/RSC-RP/nextflow_scri_config": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://github.com/Sage-Bionetworks-Workflows": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://www.hawaii.edu/its/ci/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.jax.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.genomecanada.ca/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://alliancecan.ca/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bioinformatics.ca/hub/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://www.mcgillgenomecentre.ca/platforms/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bioinfo.rimuhc.ca/labkey/home/project-start.view": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://lsi.ubc.ca/bioinformatics/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://sequencing.ubc.ca/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.bcgsc.ca/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://research.ucalgary.ca/research-services/additional-resources/core-facilities": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://galaxy.morganlangille.com/": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://usegalaxy.ca/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.networkanalyst.ca/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://rai.unam.mx/pages/ubbbc.html": {
+   "fails": 0,
+   "detail": "certificate problem"
+  },
+  "https://www.ccg.unam.mx/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.inmegen.gob.mx/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://langebio.cinvestav.mx/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.gov.br/lncc/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www5.usp.br/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ufmg.br/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bioinfo.imd.ufrn.br/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://portal.fiocruz.br/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cmm.uchile.cl/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://uchile.cl/noticias/247011/universidad-de-chile-lanza-plataforma-gratuita-de-genomica-de-celula-unica": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://umag.cl/en/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://www.a2b2c.org.ar/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.leloir.org.ar/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://exacore.uniandes.edu.co/es/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.bios.co/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://pasteur.uy/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cayetano.edu.pe/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.bdr.riken.jp/en/index.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.biken.osaka-u.ac.jp/en/laboratories/detail/64": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://sites.google.com/view/ozakilab": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.oist.jp/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://hgc.jp/english/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.kegg.jp/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://dbcls.rois.ac.jp/index-en.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ngdc.cncb.ac.cn/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.cngb.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cbi.pku.edu.cn/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "http://english.ioz.cas.cn/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://sysucc.org.cn/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://english.sinh.cas.cn/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cpos.hku.hk/bioinformatics/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://gigagalaxy.net/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://ncfb.nycu.edu.tw/en/e2.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ncfb.nycu.edu.tw/en/gp1.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ibc.sinica.edu.tw/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.kobic.re.kr/kobic/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://en.snu.ac.kr/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.a-star.edu.sg/bii": {
+   "fails": 0,
+   "detail": 202
+  },
+  "https://www.a-star.edu.sg/gis": {
+   "fails": 0,
+   "detail": 202
+  },
+  "https://medicine.nus.edu.sg/bch/bioinformatics/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://bioinformatics.kmutt.ac.th/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.biotec.or.th/home/en/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.nibm.my/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://perdanauniversity.edu.my/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://pgc.up.edu.ph/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://github.com/InternationalRiceResearchInstitute/RiceGalaxy": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://india.usegalaxy.eu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.pondiuni.edu.in/?p=30220": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://jcbose.ac.in/centre-of-excellence-in-bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ils.res.in/bioinformatics_facility.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://iasst.gov.in/bioinformatics/bio-informatics-center/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://nehu.ac.in/BIF%20Tura/about%20us.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cdfd.org.in/servicespages/bioinformatics.html": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://www.iitm.ac.in/bioinfo/Symposium-2017/pages/about.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://scfbio-iitd.res.in/scfbiogroup/bioinformaticsindia.htm": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://www.iisermohali.ac.in/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.iiitb.ac.in/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://datascience.imtech.res.in/anshu/mitolink": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ibab.ac.in/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.igib.res.in/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.icddrb.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://chrfbd.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.du.ac.bd/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://nib.gov.bd/": {
+   "fails": 0,
+   "detail": "certificate problem"
+  },
+  "https://qau.edu.pk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.comsats.edu.pk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ibmbb.cmb.ac.lk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.oucru.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.kaust.edu.sa/research/research-platforms/bioinformatics-platform": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://corelabs.kaust.edu.sa/labs/bioscience-core-lab": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://docs.hpc.kaust.edu.sa/quickstart/ibex.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://qatar-weill.cornell.edu/research/core-facilities/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.sidra.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://nyuad.nyu.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.weizmann.ac.il/LS_CoreFacilities/bioinformatics-lscf": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://methylgrammarlab.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://galaxy.ul.edu.lb/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uludag.edu.tr/en": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ibg.edu.tr/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://w3.bilkent.edu.tr/bilkent/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ibb.ut.ac.ir/en/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.h3abionet.org/": {
+   "fails": 1,
+   "detail": 503
+  },
+  "https://asbcb.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://africa.usegalaxy.eu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.sanbi.ac.za/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://health.uct.ac.za/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://hpc.uct.ac.za/index.php/hpc-cluster/": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://www.ilifu.ac.za/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "http://www.sun.ac.za/english/faculty/healthsciences/Molecular_Biology_Human_Genetics/bioinformatics": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://ceri.org.za/": {
+   "fails": 1,
+   "detail": "ConnectTimeout"
+  },
+  "https://www.wits.ac.za/research/sbimb/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://rubi.ru.ac.za/": {
+   "fails": 1,
+   "detail": "ConnectionError"
+  },
+  "https://www.up.ac.za/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://ace.ac.ug/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uvri.go.ug/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.icipe.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://kemri-wellcome.org/": {
+   "fails": 0,
+   "detail": "certificate problem"
+  },
+  "https://www.ilri.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://acegid.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://cubre.covenantuniversity.edu.ng/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.waccbip.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://kccr-ghana.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.pasteur.sn/en/research-and-public-health/epidemiology-clinical-research-and-data-science": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.mrc.gm/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.usttb.edu.ml/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://pasteur.tn/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://um6p.ma/en": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://nu.edu.eg/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.zewailcity.edu.eg/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ahri.gov.et/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uom.ac.mu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.mlw.mw/": {
+   "fails": 1,
+   "detail": 500
+  },
+  "https://www.biocommons.org.au/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://usegalaxy.org.au": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.monash.edu/researchinfrastructure/bioinformatics/whatwedo": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.melbournebioinformatics.org.au/": {
+   "fails": 0,
+   "detail": "certificate problem"
+  },
+  "https://www.wehi.edu.au/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.garvan.org.au/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.unsw.edu.au/science/ramaciotti/services-by-area-of-interest/bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.analytical.unsw.edu.au/facilities/sbf": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://docs.restech.unsw.edu.au/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.sydney.edu.au/research/facilities/sydney-informatics-hub.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://imb.uq.edu.au/qfab": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://www.agrf.org.au/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.sa-genomics.com.au": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://sahmri.org.au": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.adelaide.edu.au/phoenix/": {
+   "fails": 1,
+   "detail": 404
+  },
+  "https://www.rbg.vic.gov.au": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://confluence.csiro.au/display/SC/CSIRO+SC+Shared+Cluster+-+Petrichor": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://support.pawsey.org.au/documentation/display/US/Setonix+User+Guide": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://opus.nci.org.au/display/Help/Gadi+User+Guide": {
+   "fails": 1,
+   "detail": 503
+  },
+  "https://nectar.org.au/research-cloud/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.nesi.org.nz/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.genomics-aotearoa.org.nz/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.auckland.ac.nz/en.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.linkedin.com/jobs/search/?keywords=bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.indeed.com/jobs?q=bioinformatics": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.google.com/search?q=bioinformatics+jobs": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.glassdoor.com/Job/bioinformatics-jobs-SRCH_KO0,14.htm": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://careers.iscb.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.biostars.org/t/Jobs/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.bioinformaticscro.com/bioinformatics-jobs/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://jobrxiv.org/job-category/bioinfo/": {
+   "fails": 1,
+   "detail": 503
+  },
+  "https://evol.mcmaster.ca/evoldir.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://nf-co.re/join": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://galaxyproject.org/careers/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://himalayas.app/jobs": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://news.ycombinator.com/submitted?id=whoishiring": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.ycombinator.com/jobs": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://wellfound.com/jobs": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://aijobs.net/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://ellis.eu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.anthropic.com/careers": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://deepmind.google/about/careers/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://job-boards.greenhouse.io/isomorphiclabs": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://job-boards.greenhouse.io/recursionpharmaceuticals": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://job-boards.greenhouse.io/xairatherapeutics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://job-boards.greenhouse.io/lilasciences": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://job-boards.greenhouse.io/arcinstitute": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.illumina.com/company/careers.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://nanoporetech.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.pacb.com/company/careers/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://careers.10xgenomics.com/": {
+   "fails": 0,
+   "detail": 429
+  },
+  "https://www.qiagen.com/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://en.genomics.cn/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://en.mgi-tech.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.novogene.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://careers.smartrecruiters.com/Eurofins": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://job-boards.greenhouse.io/elementbiosciences": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://job-boards.greenhouse.io/ultimagenomics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://seqera.io/careers/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.dnanexus.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://careers.roche.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://careers.astrazeneca.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.novonordisk.com/careers.html": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://euraxess.ec.europa.eu/jobs/search": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.jobs.ac.uk/search/?keywords=bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.nature.com/naturecareers/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://jobs.sciencecareers.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://jobs.newscientist.com/": {
+   "fails": 0,
+   "detail": 406
+  },
+  "https://www.timeshighereducation.com/unijobs/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://academicpositions.com/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.academictransfer.com/en/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.findaphd.com/phds/?Keywords=bioinformatics": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.findapostdoc.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.higheredjobs.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://academicjobsonline.org/ajo": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://arbetsformedlingen.se/platsbanken/annonser?q=bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.scilifelab.se/career/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.slu.se/om-slu/jobba-pa-slu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://ki.se/en/about-ki/jobs-at-ki": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.uu.se/en/about-uu/join-us": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.lunduniversity.lu.se/about-university/work-lund-university": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.jobbnorge.no/en": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://employment.ku.dk/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://international.au.dk/about/profile/vacant-positions": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.jobly.fi/en": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://embl.wd103.myworkdayjobs.com/EMBL": {
+   "fails": 0,
+   "detail": 429
+  },
+  "https://sanger.wd103.myworkdayjobs.com/WellcomeSangerInstitute": {
+   "fails": 0,
+   "detail": 429
+  },
+  "https://www.mpg.de/jobboard": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.helmholtz.de/en/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.academics.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://emploi.cnrs.fr/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://jobs.inrae.fr/en": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.sfbi.fr/": {
+   "fails": 1,
+   "detail": 503
+  },
+  "https://broadinstitute.avature.net/careers": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.usajobs.gov/Search/Results?k=bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://jobs.biospace.com/": {
+   "fails": 0,
+   "detail": 429
+  },
+  "https://www.txgen.tamu.edu/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://universityaffairs.ca/search-job/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://jrecin.jst.go.jp/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.riken.jp/en/careers/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.a-star.edu.sg/": {
+   "fails": 0,
+   "detail": 202
+  },
+  "https://www.mycareersfuture.gov.sg/search?search=bioinformatics": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://hk.jobsdb.com/": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.naukri.com/bioinformatics-jobs": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.biotecnika.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.bdjobs.com/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.kaust.edu.sa/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.seek.com.au/bioinformatics-jobs": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.seek.co.nz/bioinformatics-jobs": {
+   "fails": 0,
+   "detail": 403
+  },
+  "https://www.cgiar.org/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.who.int/careers": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.careerjunction.co.za/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://fapesp.br/oportunidades/": {
+   "fails": 0,
+   "detail": 200
+  },
+  "https://www.computrabajo.com/": {
+   "fails": 0,
+   "detail": 200
+  }
+ }
+}
