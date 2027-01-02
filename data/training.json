@@ -866,7 +866,7 @@
     "url": "https://www.sc-best-practices.org",
     "repo_url": "https://github.com/theislab/single-cell-best-practices",
     "author": "Theis Lab",
-    "stars": 1317,
+    "stars": 1318,
     "source": "Glittr.org"
   },
   {
@@ -1146,7 +1146,7 @@
     "url": "https://github.com/ujjwalkarn/DataScienceR",
     "repo_url": "https://github.com/ujjwalkarn/DataScienceR",
     "author": "Ujjwal Karn",
-    "stars": 2151,
+    "stars": 2149,
     "source": "Glittr.org"
   },
   {
@@ -1436,7 +1436,7 @@
     "url": "https://github.com/cxli233/FriendsDontLetFriends",
     "repo_url": "https://github.com/cxli233/FriendsDontLetFriends",
     "author": "C. Li",
-    "stars": 7238,
+    "stars": 7239,
     "source": "Glittr.org"
   },
   {
@@ -1516,7 +1516,7 @@
     "url": "http://makefiletutorial.com",
     "repo_url": "https://github.com/theicfire/makefiletutorial",
     "author": "Chase Lambert",
-    "stars": 6036,
+    "stars": 6037,
     "source": "Glittr.org"
   },
   {
@@ -1646,7 +1646,7 @@
     "url": "https://thealgorithms.github.io/Python/",
     "repo_url": "https://github.com/TheAlgorithms/Python",
     "author": "The Algorithms",
-    "stars": 227076,
+    "stars": 227095,
     "source": "Glittr.org"
   },
   {
@@ -1656,7 +1656,7 @@
     "url": "http://jakevdp.github.io/PythonDataScienceHandbook",
     "repo_url": "https://github.com/jakevdp/PythonDataScienceHandbook",
     "author": "Jake Vanderplas",
-    "stars": 50653,
+    "stars": 50662,
     "source": "Glittr.org"
   },
   {
@@ -1666,7 +1666,7 @@
     "url": "https://github.com/zhiwehu/Python-programming-exercises",
     "repo_url": "https://github.com/zhiwehu/Python-programming-exercises",
     "author": "Jeffrey Hu",
-    "stars": 30082,
+    "stars": 30089,
     "source": "Glittr.org"
   },
   {
@@ -1676,7 +1676,7 @@
     "url": "https://docs.python-guide.org",
     "repo_url": "https://github.com/realpython/python-guide",
     "author": "Real Python",
-    "stars": 29987,
+    "stars": 29990,
     "source": "Glittr.org"
   },
   {
@@ -1686,7 +1686,7 @@
     "url": "https://github.com/wesm/pydata-book",
     "repo_url": "https://github.com/wesm/pydata-book",
     "author": "Wes McKinney",
-    "stars": 25180,
+    "stars": 25181,
     "source": "Glittr.org"
   },
   {
@@ -1696,7 +1696,7 @@
     "url": "https://github.com/trekhleb/learn-python",
     "repo_url": "https://github.com/trekhleb/learn-python",
     "author": "Oleksii Trekhleb",
-    "stars": 18830,
+    "stars": 18841,
     "source": "Glittr.org"
   },
   {
@@ -1706,7 +1706,7 @@
     "url": "https://github.com/gregmalcolm/python_koans",
     "repo_url": "https://github.com/gregmalcolm/python_koans",
     "author": "Greg Malcolm",
-    "stars": 5142,
+    "stars": 5143,
     "source": "Glittr.org"
   },
   {
@@ -1796,7 +1796,7 @@
     "url": "https://r4ds.hadley.nz",
     "repo_url": "https://github.com/hadley/r4ds",
     "author": "Hadley Wickham",
-    "stars": 5232,
+    "stars": 5235,
     "source": "Glittr.org"
   },
   {
@@ -1826,7 +1826,7 @@
     "url": "http://tidytextmining.com",
     "repo_url": "https://github.com/dgrtwo/tidy-text-mining",
     "author": "David Robinson",
-    "stars": 1375,
+    "stars": 1374,
     "source": "Glittr.org"
   },
   {
@@ -1876,7 +1876,7 @@
     "url": "https://rustlings.rust-lang.org",
     "repo_url": "https://github.com/rust-lang/rustlings",
     "author": "The Rust Programming Language",
-    "stars": 65248,
+    "stars": 65253,
     "source": "Glittr.org"
   },
   {
@@ -1886,7 +1886,7 @@
     "url": "https://google.github.io/comprehensive-rust/",
     "repo_url": "https://github.com/google/comprehensive-rust",
     "author": "Google",
-    "stars": 33798,
+    "stars": 33799,
     "source": "Glittr.org"
   },
   {
@@ -1916,7 +1916,7 @@
     "url": "https://ramikrispin.github.io/shinylive-r/",
     "repo_url": "https://github.com/RamiKrispin/shinylive-r",
     "author": "Rami Krispin",
-    "stars": 191,
+    "stars": 190,
     "source": "Glittr.org"
   },
   {
@@ -1976,7 +1976,7 @@
     "url": "https://leanpub.com/b/linux-devops-ebook-bundle",
     "repo_url": "https://github.com/bobbyiliev/introduction-to-bash-scripting",
     "author": "Bobby Iliev",
-    "stars": 6417,
+    "stars": 6418,
     "source": "Glittr.org"
   },
   {
@@ -1986,7 +1986,7 @@
     "url": "https://dsatcl.jeroenjanssens.com",
     "repo_url": "https://github.com/jeroenjanssens/data-science-at-the-command-line",
     "author": "Jeroen Janssens",
-    "stars": 3992,
+    "stars": 3993,
     "source": "Glittr.org"
   },
   {
@@ -2126,7 +2126,7 @@
     "url": "https://github.com/udlbook/udlbook",
     "repo_url": "https://github.com/udlbook/udlbook",
     "author": "udlbook",
-    "stars": 10276,
+    "stars": 10280,
     "source": "Glittr.org"
   },
   {
@@ -2156,7 +2156,7 @@
     "url": "https://datatalks.club/courses/de-zoomcamp",
     "repo_url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
     "author": "DataTalksClub",
-    "stars": 47703,
+    "stars": 47713,
     "source": "Glittr.org"
   },
   {
@@ -2236,7 +2236,7 @@
     "url": "https://mlabonne.github.io/blog/",
     "repo_url": "https://github.com/mlabonne/llm-course",
     "author": "Maxime Labonne",
-    "stars": 86089,
+    "stars": 86099,
     "source": "Glittr.org"
   },
   {
@@ -2306,7 +2306,7 @@
     "url": "https://mlcourse.ai",
     "repo_url": "https://github.com/Yorko/mlcourse.ai",
     "author": "Yury Kashnitsky",
-    "stars": 10832,
+    "stars": 10833,
     "source": "Glittr.org"
   },
   {
@@ -2346,7 +2346,7 @@
     "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/",
     "repo_url": "https://github.com/phlippe/uvadlc_notebooks/",
     "author": "Phillip Lippe",
-    "stars": 3217,
+    "stars": 3218,
     "source": "Glittr.org"
   },
   {
@@ -2366,7 +2366,7 @@
     "url": "https://github.com/upb-lea/reinforcement_learning_course_materials",
     "repo_url": "https://github.com/upb-lea/reinforcement_learning_course_materials",
     "author": "Paderborn University - LEA",
-    "stars": 1201,
+    "stars": 1202,
     "source": "Glittr.org"
   },
   {
@@ -2466,7 +2466,7 @@
     "url": "https://compneuro.neuromatch.io",
     "repo_url": "https://github.com/NeuromatchAcademy/course-content",
     "author": "Neuromatch Academy",
-    "stars": 3185,
+    "stars": 3188,
     "source": "Glittr.org"
   },
   {
@@ -2486,7 +2486,7 @@
     "url": "https://github.com/rmcelreath/stat_rethinking_2024",
     "repo_url": "https://github.com/rmcelreath/stat_rethinking_2024",
     "author": "Richard McElreath",
-    "stars": 1862,
+    "stars": 1863,
     "source": "Glittr.org"
   },
   {
@@ -2496,7 +2496,7 @@
     "url": "https://github.com/AllenDowney/ThinkBayes",
     "repo_url": "https://github.com/AllenDowney/ThinkBayes",
     "author": "Allen Downey",
-    "stars": 1703,
+    "stars": 1702,
     "source": "Glittr.org"
   },
   {
@@ -2506,7 +2506,7 @@
     "url": "https://openintrostat.github.io/ims/",
     "repo_url": "https://github.com/OpenIntroStat/ims/",
     "author": "OpenIntro",
-    "stars": 963,
+    "stars": 965,
     "source": "Glittr.org"
   },
   {
